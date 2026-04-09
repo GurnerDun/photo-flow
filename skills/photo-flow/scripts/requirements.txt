@@ -1,0 +1,16 @@
+# PhotoFlow — Python 依赖
+# RAW 处理
+rawpy>=0.21.0
+# 图像处理
+Pillow>=10.0.0
+numpy>=1.24.0
+# EXIF 读取
+exifread>=3.0.0
+# CLIP 预筛（较大，可单独安装）
+# open-clip-torch>=2.24.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+# HEIC 支持
+pillow-heif>=0.16.0
+# 照片去重（感知哈希）
+ImageHash>=4.3.1
